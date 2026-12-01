@@ -1,0 +1,7 @@
+Снятие:\s*(−?\d[\d\s.,]*)\s*([^\s]+)\s*Депозит\s*\*(\d{4}).*?Остаток:\s*(\d[\d\s.,]*[.,]\d{2})\s*([^\s]+)
+
+-----COLUMNS-----
+outcome;instrument;syncid#cash;balance;acc_instrument
+
+-----EXAMPLE-----
+Снятие: −5 000.00 ₸ Депозит *2821 Остаток: 266 916.07 ₸ ║ ForteApp
