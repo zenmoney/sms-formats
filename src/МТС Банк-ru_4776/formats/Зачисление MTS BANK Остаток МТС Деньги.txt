@@ -1,0 +1,7 @@
+Зачисление\s+(\d[\d\s.,]*?)([^\w\s,]+),\s*([A-Z]+(?:\s+[A-Z]+)*)\.\s*Остаток:\s*(\d[\d\s.,]*[.,]\d{2})([^\w\s,]+),\s*\*(\d{4})\s*║
+
+-----COLUMNS-----
+income;instrument;payee;balance;acc_instrument;syncid
+
+-----EXAMPLE-----
+Зачисление 9762.74₽, MTS  BANK. Остаток: 149658.88₽, *9664 ║ МТС Деньги
