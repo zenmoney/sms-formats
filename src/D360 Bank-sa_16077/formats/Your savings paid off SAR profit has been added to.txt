@@ -1,0 +1,10 @@
+savings paid off!\s+(\S+)\s+(\d[\d\s.,]*\d|\d)\s+profit has been added to your\s+(.+?)\s+\*(\d{4})\s+for the period ending\s+(\d{2}[-./]\d{2}[-./]\d{2,4})
+
+-----COLUMNS-----
+instrument;income;comment;syncid;date#dMy
+
+-----EXAMPLE-----
+Your savings paid off! SAR 125.50 profit has been added to your Sanabil Monthly Account *9012 for the period ending 28/02/2026. Here's to the next one.
+
+-----EXAMPLE-----
+Your savings paid off! SAR 1,250.75 profit has been added to your Goal Savings Account *3480 for the period ending 31/03/2026. Here's to the next one.
