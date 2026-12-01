@@ -1,0 +1,7 @@
+(\d[\d\s.,]*)\s+([^\w\s\d]+)\s+—\s+У вас ещё:\s+(\d[\d\s.,]*[.,]\d{2})(?=\s)(?:\s+)([^\w\s\d]+)\s+Счёт карты МИР ••\s+(\d{4})\s+║\s+🥑\s+Что-то купили в\s+(.+)
+
+-----COLUMNS-----
+outcome;instrument;balance;acc_instrument;syncid;payee
+
+-----EXAMPLE-----
+99 ₽ — У вас ещё: 31 677,94 ₽ Счёт карты МИР •• 2272 ║ 🥑 Что-то купили в SUPERMARKET PAKET No6_
