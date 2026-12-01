@@ -1,0 +1,7 @@
+Перевод по СБП\s+(\d[\d\s.,]*)\s+([^\dA-Za-zА-Яа-я\s])\s+(.+?)\s+Доступно\s+(\d[\d\s.,]*)\s+([^\dA-Za-zА-Яа-я\s])
+
+-----COLUMNS-----
+outcome;instrument;payee;av_balance;acc_instrument
+
+-----EXAMPLE-----
+Перевод по СБП 100 000 ₽  Дмитрий Викторович С. Доступно 2 500 ₽ ║ WB Банк
