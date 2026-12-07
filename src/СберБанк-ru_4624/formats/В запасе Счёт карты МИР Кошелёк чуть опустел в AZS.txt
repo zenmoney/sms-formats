@@ -1,7 +1,0 @@
-(\d[\d\s .,]*?)\s*([^\w\s])\s*—\s*В запасе:\s*(\d[\d\s .,]*?)\s*([^\w\s])\s*Счёт карты МИР ••\s*(\d{4})\s*║\s*Кошелёк чуть опустел в\s+(.+)
-
------COLUMNS-----
-outcome;instrument;av_balance;acc_instrument;syncid;payee
-
------EXAMPLE-----
-1 935 ₽ — В запасе: 1 396,10 ₽ Счёт карты МИР •• 5994 ║ Кошелёк чуть опустел в AZS Milya

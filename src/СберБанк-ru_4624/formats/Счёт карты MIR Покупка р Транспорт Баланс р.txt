@@ -1,7 +1,7 @@
-Счёт карты MIR-(\d{4})\s+(\d{2}\.\d{2}\.\d{2})\s+\d{2}:\d{2}\s+Покупка\s+(\d[\d\s.,]*)([А-Яа-яЁё])\s+(.+?)\s+Баланс:\s+(\d[\d\s.,]*[.,]\d{2})([А-Яа-яЁё])
+(\d{4})\s+(\d{2}[-./]\d{2}[-./]\d{2,4})\s+\d{2}:\d{2}(?::\d{2})?\s+Покупка\s+(\d[\d\s.,]*)(?![\d.,])(\S+)\s+(.+?)\s+Баланс:\s+(-?\d[\d\s.,]*)(?![\d.,])(\S+)(?=\s|$)
 
 -----COLUMNS-----
-syncid;date#dMy;outcome;instrument;payee;balance;acc_instrument
+syncid;date#dMy;outcome;instrument;payee;av_balance;acc_instrument
 
 -----EXAMPLE-----
 Счёт карты MIR-5712 05.11.26 19:13 Покупка 46р Транспорт Баланс: 345.19р
