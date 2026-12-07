@@ -1,0 +1,7 @@
+(\d[\d\s.,]*?)\s+(\S+)\s+interest was added to your
+
+-----COLUMNS-----
+income;instrument
+
+-----EXAMPLE-----
+644,63 kr interest was added to your "Flex account" ║ Interest earned
