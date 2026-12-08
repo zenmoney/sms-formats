@@ -1,0 +1,7 @@
+Снятие наличных:\s*-(\d[\d ]*\.\d{2})\s*([^\w\s\d.,-]+)\s+(.+?)\s+Карта\s+\*(\d{4})\s+Остаток:\s*(\d[\d ]*\.\d{2})\s*([^\w\s\d.,-]+)
+
+-----COLUMNS-----
+outcome;instrument;payee;syncid#cash;balance;acc_instrument
+
+-----EXAMPLE-----
+Снятие наличных: -370 000.00 ₸ Astana Dostyk st. 9 Карта *6074 Остаток: 19 411.49 ₸ ║ ForteApp
