@@ -1,0 +1,7 @@
+Сатып алу:\s*(\d(?:[\d\s.,]*\d)?)\s*([^\s\d]+)\s+(.+?)\s+Қалғаны:\s*(\d[\d\s.,]*[.,]\d{2})(?=\s|$)\s*([^\s\d]+)
+
+-----COLUMNS-----
+outcome;instrument;payee;balance;acc_instrument
+
+-----EXAMPLE-----
+Сатып алу: 1 080 ₸ UBER Қалғаны: 124 754,82 ₸ ║
