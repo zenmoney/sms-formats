@@ -1,0 +1,10 @@
+Fund Transfer Credited\s+From:\s+(.+?)\s+To:\s+\*{0,2}(\d{3,4})\s+IBAN:\s+\*{0,2}(\d{3,4})\s+Amount:\s+(\d[\d\s.,]*\d|\d)\s+(\S+)\s+On:\s+(\d{4}-\d{2}-\d{2})
+
+-----COLUMNS-----
+payee;syncid;comment;income;instrument;date#yMd
+
+-----EXAMPLE-----
+Fund Transfer Credited From: PAVEL SMIRNOV SMIRNOV To: **3489 IBAN: **2167 Amount: 825.00 SAR On: 2026-03-14 10:18:22
+
+-----EXAMPLE-----
+Fund Transfer Credited From: OLGA KUZNETSOVA To: **3489 IBAN: **2167 Amount: 1,825.50 SAR On: 2026-04-02 09:07:11
