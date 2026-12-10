@@ -1,0 +1,7 @@
+Citi Alert: Card ending in (\d{4}) was not present for a ([^\d\s]+)(\d+\.\d{2}) transaction at ([^.]+)\. View at citi\.com/citimobileapp
+
+-----COLUMNS-----
+syncid;instrument;outcome;payee
+
+-----EXAMPLE-----
+Citi Alert: Card ending in 9340 was not present for a $60.98 transaction at WWW COSTCO C. View at citi.com/citimobileapp
