@@ -1,4 +1,4 @@
-^([\d\s.,]*\d)\s*([A-Z]{3})\s+([A-Za-z\s,-]+?)\s+║\s+(?!Funds\s+Top)(.*)
+^-?([\d\s.,]*\d)\s*([A-Z]{3})\.?\s+([A-Za-z\s,-]+?)\s+║\s+(?!Funds\s+Top)(.*)
 
 -----COLUMNS-----
 outcome;instrument;comment;payee
@@ -11,3 +11,6 @@ outcome;instrument;comment;payee
 
 -----EXAMPLE-----
 202.00 USD Financial Institutions - Trade And Services ║ Mobile App
+
+-----EXAMPLE-----
+-1,990.00 KZT. Transportation services ║ Yandex.go
