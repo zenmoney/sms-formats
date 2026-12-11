@@ -1,0 +1,10 @@
+Bill Payment\s+(\S+)\s+(\d[\d\s.,]*\d|\d)\s+was paid to biller\s+(\d+);\s*(.+?)\s+from\s+.+?\s+\((\d{4})\)\s+on\s+(\d{4}-\d{2}-\d{2})\s+\d{2}:\d{2}:\d{2}\s+Balance:\s+(\S+)\s+(\d[\d\s.,]*\d|\d)
+
+-----COLUMNS-----
+instrument;outcome;comment;payee;syncid;date#yMd;acc_instrument;balance
+
+-----EXAMPLE-----
+Bill Payment SAR 85.00 was paid to biller 1029384765; Residents Services from SAB Visa Emirates Credit card (7643) on 2026-03-12 16:07:31 Balance: SAR 54210.25
+
+-----EXAMPLE-----
+Bill Payment SAR 1,250.00 was paid to biller 1029384765; Residents Services from SAB Visa Emirates Credit card (7643) on 2026-04-05 08:21:44 Balance: SAR 52,960.25

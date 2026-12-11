@@ -1,0 +1,10 @@
+Your\s+(\S+)\s+(\d[\d\s.,]*\d|\d)\s+interest for\s+(\w+)\s+has been credited to your account
+
+-----COLUMNS-----
+instrument;income;comment
+
+-----EXAMPLE-----
+Your AED 184.25 interest for March has been credited to your account
+
+-----EXAMPLE-----
+Your AED 2,040.00 interest for September has been credited to your account
