@@ -1,4 +1,4 @@
-^Покуп.*?([\d\s.,]*\d)\s*([A-Z]{3}).*\*(\d{4})\W?\s+.осту.*?(-?[\d\s.,]*\d)\s*([A-Z]{3}).*║\s+(.*)
+^Покупка на\s+(\d[\d\s.,]*)\s+([A-Z]{3}),\s+карта\s+\*(\d{4})\.\s+Доступно\s+(-?\d[\d\s.,]*)\s+([A-Z]{3})\s+║\s+(.+)$
 
 -----COLUMNS-----
 outcome;instrument;syncid;av_balance;acc_instrument;payee
