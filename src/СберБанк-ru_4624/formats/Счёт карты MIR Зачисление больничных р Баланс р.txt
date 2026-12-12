@@ -1,0 +1,7 @@
+MIR-(\d{4}).*?Зачисление\s+(.+?)\s+(\d[\d\s.,]*[.,]\d{2})(\S+)\s+Баланс:\s+(\d[\d\s.,]*[.,]\d{2})(\S+)
+
+-----COLUMNS-----
+syncid;comment;income;instrument;balance;acc_instrument
+
+-----EXAMPLE-----
+Счёт карты MIR-4199 05:02 Зачисление больничных 15 984.96р Баланс: 17 025.89р
