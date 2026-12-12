@@ -1,0 +1,7 @@
+Покупка:\s*(\d[\d\s\u00a0]*[,.]\d{2})\s*([A-Z]{2,3}\$?|[^\w\s]+)\s*\((\d[\d\s\u00a0]*[,.]\d{2})\s*([A-Z]{2,3}\$?|[^\w\s]+)\)\s*(.*?)\s+Доступно:\s*(\d[\d\s\u00a0]*[,.]\d{2})\s*([A-Z]{2,3}\$?|[^\w\s]+)\s*║\s*Kaspi Gold
+
+-----COLUMNS-----
+op_outcome;op_instrument;outcome;instrument;payee;av_balance;acc_instrument
+
+-----EXAMPLE-----
+Покупка: 12,96 HK$ (764,92 ₸) PinDuoDuo Доступно: 71 594,29 ₸ ║ Kaspi Gold
