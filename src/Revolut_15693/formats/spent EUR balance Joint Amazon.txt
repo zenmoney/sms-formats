@@ -1,0 +1,7 @@
+(\d[\d\s.,]*)\s+([^\w\s\d.,]+)\s+spent.*?balance:\s*(\d[\d\s.,]*)\s+([^\w\s\d.,]+).*?║\s*Joint\s*·\s*(.+)$
+
+-----COLUMNS-----
+outcome;instrument;balance;acc_instrument;payee
+
+-----EXAMPLE-----
+22,81 € spent  ⚠️ EUR balance: 21,88 € ║ Joint · Amazon
