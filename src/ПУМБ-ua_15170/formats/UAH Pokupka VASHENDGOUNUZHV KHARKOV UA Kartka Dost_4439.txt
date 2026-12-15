@@ -8,6 +8,3 @@ outcome;instrument;payee;date#dMy;syncid;av_balance
 
 -----EXAMPLE-----
 3705.91UAH Spysannia 21-02-2020 20:42 Rahunok: * 7746 Dostupno: 2450.00UAH Vlasni koshty: 0.00UAH ║ ОПЕРАЦІЯ:
-
------EXAMPLE-----
-564.37UAH Покупка DominosPiccaTOV1 KIYEV UA 31-03-2020 18:52 Кредитна карта: *8424 Доступно: 6970.35UAH ║ ОПЕРАЦІЯ:
