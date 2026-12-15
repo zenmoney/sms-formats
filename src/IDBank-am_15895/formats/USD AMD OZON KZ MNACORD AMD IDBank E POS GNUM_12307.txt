@@ -1,0 +1,7 @@
+(\d[\d,]*\.\d{2})\s+([A-Z]{3})\s+(\d[\d,]*\.\d{2})\s+([A-Z]{3})\s+\d{4}\*{3}(\d{4}),\s+(.+?)\s+(\d{2}\.\d{2}\.\d{4})\s+\d{2}:\d{2}\s+MNACORD:\s+(\d[\d,]*\.\d{2})\s+([A-Z]{3})\s+║\s+IDBank: E-POS GNUM
+
+-----COLUMNS-----
+op_outcome;op_instrument;outcome;instrument;syncid;payee;date#dMy;balance;acc_instrument
+
+-----EXAMPLE-----
+2.36 USD 866.21 AMD 4318***4123, OZON, KZ 06.12.2026 08:56 MNACORD: 5,730.14 AMD ║ IDBank: E-POS GNUM
