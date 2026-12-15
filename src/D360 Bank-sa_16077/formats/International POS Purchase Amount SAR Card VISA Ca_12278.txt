@@ -1,0 +1,10 @@
+International POS Purchase\s+Amount:\s+(\S+)\s+(\d[\d\s.,]*\d|\d)\s+Card:\s+\*(\d{4}).*?Fee:\s+\S+\s+(\d[\d\s.,]*\d|\d)\s+At:\s+(.+?)\s+Country:.*?On:\s+(\d{4}-\d{2}-\d{2})
+
+-----COLUMNS-----
+instrument;outcome;syncid;fee;payee;date#yMd
+
+-----EXAMPLE-----
+International POS Purchase Amount: SAR 75.00 Card: *1234 - VISA (Card) Fee: SAR 0.00 At: ACME SOFTWARE SUBSCR Country: United States On: 2026-03-19 18:21
+
+-----EXAMPLE-----
+International POS Purchase Amount: SAR 1,080.00 Card: *9012 - VISA (Card) Fee: SAR 0.00 At: SAMPLE STORE POS Country: United States On: 2026-04-11 11:05
