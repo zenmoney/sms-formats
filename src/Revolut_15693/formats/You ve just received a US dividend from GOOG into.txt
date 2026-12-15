@@ -1,0 +1,7 @@
+You’ve just received a (\d[\d\s.,]*)\s+(\S+)\s+dividend from (.+?)\s+into
+
+-----COLUMNS-----
+income;instrument;payee
+
+-----EXAMPLE-----
+You’ve just received a 0,07 US$ dividend from GOOG into your investment account ║ Dividend payment received
