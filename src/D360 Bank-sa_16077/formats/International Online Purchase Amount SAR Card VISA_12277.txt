@@ -1,0 +1,10 @@
+International Online Purchase\s+Amount:\s+(\S+)\s+(\d[\d\s.,]*\d|\d)\s+Card:\s+\*(\d{4}).*?Fee:\s+(\d[\d\s.,]*\d|\d)\s+At:\s+(.+?)\s+Account number:.*?On:\s+(\d{4}-\d{2}-\d{2})
+
+-----COLUMNS-----
+instrument;outcome;syncid;fee;payee;date#yMd
+
+-----EXAMPLE-----
+International Online Purchase Amount: SAR 42.50 Card: *1234 - VISA Ecommerce Fee: 0.00 At: EXAMPLE CLOUD AI Account number: *5678 Country: United States On: 2026-03-20 14:35
+
+-----EXAMPLE-----
+International Online Purchase Amount: SAR 1,199.00 Card: *9012 - VISA Ecommerce Fee: 1.50 At: SAMPLE WEB SERVICES Account number: *3480 Country: United States On: 2026-04-08 09:17
