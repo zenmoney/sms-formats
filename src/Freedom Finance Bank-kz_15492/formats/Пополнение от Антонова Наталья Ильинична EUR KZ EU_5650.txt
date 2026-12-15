@@ -1,7 +1,0 @@
-^(?:Popoln\w+\s+ot|Пополн\w+\s+от)\s+(.*?)\s+([\d\s.,]*\d)\s*([A-Z]{3}),\s+[A-Z]{2}\d+\*+(\d{3,4})[A-Z]{3},\s+(\d{2}[-./]\d{2}[-./]\d{2,4}).*(?:stat|стат).*?(-?[\d\s.,]*\d)\s*([A-Z]{3}).*
-
------COLUMNS-----
-payee;income;instrument;syncid;date#dMy;av_balance;acc_instrument
-
------EXAMPLE-----
-Пополнение от Антонова Наталья Ильинична 50.05 EUR, KZ435*790EUR, 31.01.23 02:42:15, остаток 50.05 EUR ║ BANKFFIN
