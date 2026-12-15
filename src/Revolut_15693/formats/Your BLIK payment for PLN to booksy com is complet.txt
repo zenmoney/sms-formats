@@ -5,3 +5,6 @@ outcome;instrument;payee
 
 -----EXAMPLE-----
 Your BLIK payment for 120 PLN to booksy.com is complete! Tap for details ║ BLIK payment successful ✅
+
+-----EXAMPLE-----
+Your BLIK payment for 49,95 PLN to www.dominospizza.pl is complete! Tap for details ║ BLIK payment successful ✅

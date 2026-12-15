@@ -5,3 +5,9 @@ outcome;instrument;balance;acc_instrument;payee
 
 -----EXAMPLE-----
 22,81 € spent  ⚠️ EUR balance: 21,88 € ║ Joint · Amazon
+
+-----EXAMPLE-----
+2 € spent EUR balance: 199,23 € ║ Joint · PAWAN SUPERMERCADO
+
+-----EXAMPLE-----
+6,65 € spent EUR balance: 561,71 € ║ Joint · Santo Pecado
