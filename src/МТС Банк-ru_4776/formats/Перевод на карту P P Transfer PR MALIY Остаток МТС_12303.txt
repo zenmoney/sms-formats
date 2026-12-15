@@ -1,0 +1,7 @@
+Перевод на карту\s*(\d[\d\s.,]*)\s*(\S+),\s*P2P Transfer\s+(.+?)\.\s*Остаток:\s*(\d[\d\s.,]*)\s*(\S+),\s*\*(\d{4})
+
+-----COLUMNS-----
+outcome;instrument;payee;balance;acc_instrument;syncid
+
+-----EXAMPLE-----
+Перевод на карту 100₽, P2P Transfer  PR MALIY. Остаток: 100₽, *4602 ║ МТС Деньги
