@@ -1,0 +1,7 @@
+^PURCHASE\s+([\d.,]+)\s+([A-Z]{3})\s+\d+\*+(\d{4})\s+(.+?)\s+(\d{4}-\d{2}-\d{2})\s+\d{2}:\d{2}:\d{2}\s+BALANCE:\s+([\d.,]+)\s+([A-Z]{3})
+
+-----COLUMNS-----
+outcome;instrument;syncid;payee;date#yMd;av_balance;acc_instrument
+
+-----EXAMPLE-----
+PURCHASE 50.00 EUR 5181********6830 KILOBANAN, PRT 2026-12-06 06:36:27 BALANCE: 106.93 EUR

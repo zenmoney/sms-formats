@@ -3,3 +3,4 @@ roscapbank
 Bank_DOM.RF
 com.bssys.roscapretail
 com.bank.domrf.v2
+dom.rf_bank
