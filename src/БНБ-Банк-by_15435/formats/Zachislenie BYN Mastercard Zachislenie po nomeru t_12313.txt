@@ -1,0 +1,10 @@
+Zachislenie;\s*(\d[\d\s.,]*)\s+([A-Z]{3});\s+Mastercard#\d*(\d{4});.*?MCC\s+(\d+);\s+(\d{2}/\d{2}/\d{4})\s+\d{2}:\d{2}:\d{2};\s+Dostupno:\s+(\d[\d\s]*(?:[.,]\d+)?)(?=\s)(?:\s+)([A-Z]{3})
+
+-----COLUMNS-----
+income;instrument;syncid;mcc;date#dMy;av_balance;acc_instrument
+
+-----EXAMPLE-----
+Zachislenie; 150 BYN; Mastercard#7887; Zachislenie po nomeru telefona>MINSK>BLR; MCC 6012; 13/12/2026 13:09:14; Dostupno: 156.8 BYN
+
+-----EXAMPLE-----
+Zachislenie; 900 BYN; Mastercard#4294; Zachislenie po nomeru telefona>MINSK>BLR; MCC 6012; 02/10/2026 17:53:54; Dostupno: 2454.48 BYN
