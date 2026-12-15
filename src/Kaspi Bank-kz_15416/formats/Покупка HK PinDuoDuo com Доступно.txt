@@ -5,3 +5,6 @@ outcome;instrument;op_outcome;op_instrument;payee;av_balance;acc_instrument
 
 -----EXAMPLE-----
 Покупка: 8,52 HK$ (516,88 ₸) PinDuoDuo.com Доступно: 26 723,11 ₸ ║
+
+-----EXAMPLE-----
+Покупка: 12,96 HK$ (764,92 ₸) PinDuoDuo Доступно: 71 594,29 ₸ ║ Kaspi Gold
