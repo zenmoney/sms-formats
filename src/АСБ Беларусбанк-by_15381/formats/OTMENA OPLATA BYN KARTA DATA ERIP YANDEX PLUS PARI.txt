@@ -1,0 +1,7 @@
+OTMENA OPLATA\s+(\d[\d\s.,]*)\s+([A-Z]{3})\s+KARTA\s+#(\d{4})\s+DATA\s+(\d{2}\.\d{2}\.\d{4})\s+\d{2}:\d{2}:\d{2}\s+(.*?)\s+MCC:(\d{4})\s+OSTATOK\s+(-?\d[\d\s.,]*[.,]\d{2})\s+([A-Z]{3})
+
+-----COLUMNS-----
+income;instrument;syncid;date#dMy;payee;mcc;balance;acc_instrument
+
+-----EXAMPLE-----
+OTMENA OPLATA 1.00 BYN  KARTA #3645 DATA 14.12.2026 20:43:27 ERIP YANDEX.PLUS PARIT >MINSK>BY MCC:5815 OSTATOK 652.47 BYN
