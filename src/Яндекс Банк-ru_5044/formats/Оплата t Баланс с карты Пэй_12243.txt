@@ -1,4 +1,4 @@
-Оплата\s+([^.]+?)\.\s+Баланс:\s*(\d[\d\s.,]*)\s*(\S+)\s*║\s*−\s*(\d[\d\s.,]*)\s*(\S+)\s+с карты\s+(\S+)
+Оплата\s+([^.]+?)\..*?Баланс:\s*(\d[\d\s.,]*)\s*(\S+)\s*║\s*−\s*(\d[\d\s.,]*)\s*(\S+)\s+с карты\s+(\S+)
 
 -----COLUMNS-----
 payee;balance;acc_instrument;outcome;instrument;syncid
@@ -11,3 +11,6 @@ payee;balance;acc_instrument;outcome;instrument;syncid
 
 -----EXAMPLE-----
 Оплата интернета и ТВ Telecoma. Баланс: 867,92 ₽ ║ −100 ₽ с карты Пэй
+
+-----EXAMPLE-----
+Оплата Билайн. Кешбэк: +40 баллов Плюса. Баланс: 0,9 ₽ ║ −798 ₽ с карты Пэй
