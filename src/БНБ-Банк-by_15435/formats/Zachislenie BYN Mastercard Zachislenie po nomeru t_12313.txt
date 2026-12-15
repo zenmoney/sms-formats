@@ -8,4 +8,3 @@ Zachislenie; 150 BYN; Mastercard#7887; Zachislenie po nomeru telefona>MINSK>BLR;
 
 -----EXAMPLE-----
 Zachislenie; 900 BYN; Mastercard#4294; Zachislenie po nomeru telefona>MINSK>BLR; MCC 6012; 02/10/2026 17:53:54; Dostupno: 2454.48 BYN
-
