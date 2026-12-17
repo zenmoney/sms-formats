@@ -1,0 +1,7 @@
+Перевод на карту\s+(\d[\d\s.,]*)([^,\s]+),\s+(.+?)\.\s+Остаток:\s+(-?\d[\d\s]*[.,]\d{2})([^,\s]+),\s+\*(\d{4})
+
+-----COLUMNS-----
+outcome;instrument;payee;balance;acc_instrument;syncid
+
+-----EXAMPLE-----
+Перевод на карту 3800₽, PEREVOD TO MTSB FROM M. Остаток: 4724.19₽, *3582 ║ МТС Деньги
