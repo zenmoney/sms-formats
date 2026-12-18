@@ -1,0 +1,7 @@
+Оплата\s+(\d[\d\s.,]*)\s*([^\w\s,]+),\s+(.+?)\.\s+Лимит:.*?\*(\d{4})
+
+-----COLUMNS-----
+outcome;instrument;payee;syncid
+
+-----EXAMPLE-----
+Оплата 370₽, OD KALANCHEVSKAYA. Лимит: 599630₽, *6808 ║ МТС Деньги
