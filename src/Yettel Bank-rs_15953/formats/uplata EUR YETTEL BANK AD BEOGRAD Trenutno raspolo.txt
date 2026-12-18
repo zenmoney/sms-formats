@@ -1,0 +1,7 @@
+\d{4}\*{4}(\d{4}),\s*uplata:\s*(\d[\d\s.,]*)\s+([A-Z]{3}),\s*(\d{2}\.\d{2}\.\d{4}),\s*(.+?)\s*\.\s*Trenutno raspolozivo:\s*(\d[\d\s.,]*)\s+([A-Z]{3})
+
+-----COLUMNS-----
+syncid;outcome;instrument;date#dMy;payee;av_balance;acc_instrument
+
+-----EXAMPLE-----
+5574****0678, uplata: 1,445.00 EUR, 18.12.2026, YETTEL.BANK AD        BEOGRAD . Trenutno raspolozivo: 1,445.00 EUR. ║ Transakcija je odobrena
