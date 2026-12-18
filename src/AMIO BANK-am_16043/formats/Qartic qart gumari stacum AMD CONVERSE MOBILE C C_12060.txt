@@ -1,4 +1,4 @@
-(\d[\d\s.,]*(?:[.,]\d{2})?)\s+([A-Z]{3})\s+\d{4}\*+(\d{4})\s+(.+?),\s+AM\s+(\d{2}\.\d{2}\.\d{2})\s+\d{2}:\d{2},.*?Mnacord:\s+(\d[\d\s.,]*(?:[.,]\d{2})?)\s+([A-Z]{3})
+(\d[\d\s.,]*(?:[.,]\d{2})?)\s+([A-Z]{3})\s+\d{4}\*+(\d{4})\s+(.+?),\s+[A-Z]{2}\s+(\d{2}\.\d{2}\.\d{2})\s+\d{2}:\d{2},.*?Mnacord:\s+(\d[\d\s.,]*(?:[.,]\d{2})?)\s+([A-Z]{3})
 
 -----COLUMNS-----
 income;instrument;syncid;payee;date#dMy;balance;acc_instrument

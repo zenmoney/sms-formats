@@ -1,4 +1,4 @@
-^GNUM.*?([\d\s.,]*\d)\s*([A-Z]{3}).*?\*(\d{4})\W?\s+(.*?)\W?\s+(\d{2}[-./]\d{2}[-./]\d{2,4}).*MNACORD.*?(-?[\d\s.,]*\d)\s*([A-Z]{3}).*
+^GNUM.*?([\d\s.,]*\d)\s*([A-Z]{3}).*?\*(\d{4})\W?\s+(.*?)(?:,\s*[A-Z]{2})?\W?\s+(\d{2}[-./]\d{2}[-./]\d{2,4}).*MNACORD.*?(-?[\d\s.,]*\d)\s*([A-Z]{3}).*
 
 -----COLUMNS-----
 outcome;instrument;syncid;payee;date#dMy;av_balance;acc_instrument
