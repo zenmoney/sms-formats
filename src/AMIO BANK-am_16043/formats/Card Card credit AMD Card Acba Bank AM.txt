@@ -1,0 +1,20 @@
+(?:Card2Card credit|Քարտից քարտ գումարի ստացում|Пополнение перевода с карты на карту)\s+(\d[\d\s.,]*[.,]\d{2})\s+([A-Z]{3})\s+(?:Card|Քարտ|Карта)\W+(\d{4})\s+(.+?)\s*,\s*[A-Z]{2}\b
+
+-----COLUMNS-----
+income;instrument;syncid;payee
+
+-----EXAMPLE-----
+Card2Card credit 7,000.00 AMD
+Card • 1234 Acba Bank                  , AM
+
+-----EXAMPLE-----
+Card2Card credit 6,600.00 AMD
+Card • 1234 AMERIABANK API GATE, AM
+
+-----EXAMPLE-----
+Քարտից քարտ գումարի ստացում 6,600.00 AMD
+Քարտ • 1234 AMERIABANK API GATE, AM
+
+-----EXAMPLE-----
+Пополнение перевода с карты на карту 6,600.00 AMD
+Карта • 1234 AMERIABANK API GATE, AM
