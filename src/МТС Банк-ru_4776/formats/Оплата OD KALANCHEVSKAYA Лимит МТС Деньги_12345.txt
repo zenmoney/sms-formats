@@ -8,4 +8,3 @@ outcome;instrument;payee;av_balance;acc_instrument;syncid
 
 -----EXAMPLE-----
 Оплата 2123.50₽, Магнит. Лимит: 17709.11₽, *5374
-
