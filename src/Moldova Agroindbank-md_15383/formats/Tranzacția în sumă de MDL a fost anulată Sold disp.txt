@@ -1,0 +1,7 @@
+.*a fost anulată.*
+
+-----COLUMNS-----
+
+
+-----EXAMPLE-----
+Tranzacția în sumă de 22 MDL a fost anulată. Sold disponibil: 2649.2 MDL. ║
