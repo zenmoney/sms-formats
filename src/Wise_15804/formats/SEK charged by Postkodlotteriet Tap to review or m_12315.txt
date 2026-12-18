@@ -1,0 +1,7 @@
+(\d[\d\s.,]*)\s+([A-Z]{3})\s+charged by\s+(.+?)\.
+
+-----COLUMNS-----
+outcome;instrument;payee
+
+-----EXAMPLE-----
+188 SEK charged by Postkodlotteriet. Tap to review or manage your recurring payments. ║ Card payment

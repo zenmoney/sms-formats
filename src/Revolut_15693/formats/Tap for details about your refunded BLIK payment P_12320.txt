@@ -1,0 +1,7 @@
+refunded BLIK payment:\s*(\d[\d\s.,]*?)\s+([A-Z]{3})\s+from\s+(.+?)\s+║
+
+-----COLUMNS-----
+income;instrument;payee
+
+-----EXAMPLE-----
+Tap for details about your refunded BLIK payment: 10 PLN from booksy.com ║ BLIK payment refunded 🔄

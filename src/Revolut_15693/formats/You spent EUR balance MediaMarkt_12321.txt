@@ -1,0 +1,7 @@
+🛍 You spent\s+([^\d\s]+)\s*(\d[\d\s.,]*[.,]\d{2})\s+[A-Z]{3}\s+balance:\s*(?=[^\d]*?(\d[\d\s.,]*[.,]\d{2}))([^\d\s]+)\s*\d[\d\s.,]*[.,]\d{2}\s+║
+
+-----COLUMNS-----
+instrument;outcome;balance;acc_instrument
+
+-----EXAMPLE-----
+🛍 You spent € 41,99 EUR balance: € 1.646,61 ║ MediaMarkt
