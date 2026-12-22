@@ -1,0 +1,7 @@
+YOUR CARD \*(\d{4}) WAS AUTHORISED AT (.+?) FOR ([^\w\s])(\d[\d\s]*[.,]\d{2}) AT
+
+-----COLUMNS-----
+syncid;payee;instrument;outcome
+
+-----EXAMPLE-----
+YOUR CARD *1314 WAS AUTHORISED AT BOLT EUO2612161108 FOR €7,00 AT 13:08.
