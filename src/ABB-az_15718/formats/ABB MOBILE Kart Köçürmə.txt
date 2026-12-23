@@ -1,0 +1,7 @@
+Kart:\s*\*\*(\d{4}).*?Köçürmə:\s*\+[\u200e]*(\d+[.,]\d{2})[\u200e]*([^\s]+)
+
+-----COLUMNS-----
+syncid;income;instrument
+
+-----EXAMPLE-----
+ABB MOBILE Kart: **4557‎ ║ 💸 Köçürmə: +‎10.00‎₼
