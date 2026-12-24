@@ -1,0 +1,20 @@
+(?:Purchase|Գնում|Покупка)\s+(\d[\d\s.,]*[.,]\d{2})\s+([A-Z]{3})\s+(?:Card|Քարտ|Карта)\W+(\d{4})\s+(.+?),\s*[A-Z]{2}\b
+
+-----COLUMNS-----
+outcome;instrument;syncid;payee
+
+-----EXAMPLE-----
+Purchase 6,800.00 AMD
+Card • 1234 SKY DILIJAN, AM
+
+-----EXAMPLE-----
+Purchase 10,000.00 AMD
+Card • 1234 ZOO MALL 3, AM
+
+-----EXAMPLE-----
+Գնում 6,800.00 AMD
+Քարտ • 1234 SKY DILIJAN, AM
+
+-----EXAMPLE-----
+Покупка 6,800.00 AMD
+Карта • 1234 SKY DILIJAN, AM

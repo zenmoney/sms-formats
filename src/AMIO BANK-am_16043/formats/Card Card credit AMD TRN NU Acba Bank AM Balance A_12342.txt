@@ -1,0 +1,16 @@
+(?:Card2Card credit|Քարտից քարտ գումարի ստացում|Пополнение перевода с карты на карту)\s+(\d[\d\s.,]*[.,]\d{2})\s+([A-Z]{3})\s+\d+\*+(\d{4}),\s*TRN NU\s+\d+\s+(.+?)\s*,\s*[A-Z]{2}\s+(\d{2}\.\d{2}\.\d{2})\s+\d{2}:\d{2},\s*(?:Balance|Մնացորդ|Баланс):\s*(-?\d[\d\s.,]*[.,]\d{2})\s+([A-Z]{3})
+
+-----COLUMNS-----
+income;instrument;syncid;payee;date#dMy;balance;acc_instrument
+
+-----EXAMPLE-----
+Card2Card credit 7,000.00 AMD 5175***1234, TRN NU 700000001 Acba Bank , AM 18.12.26 14:33, Balance: 12,345.67 AMD
+
+-----EXAMPLE-----
+Card2Card credit 6,600.00 AMD 5175***1234, TRN NU 700000002 AMERIABANK API GATE, AM 18.12.26 14:39, Balance: 12,345.67 AMD
+
+-----EXAMPLE-----
+Քարտից քարտ գումարի ստացում 6,600.00 AMD 5175***1234, TRN NU 700000002 AMERIABANK API GATE, AM 18.12.26 14:39, Մնացորդ: 12,345.67 AMD
+
+-----EXAMPLE-----
+Пополнение перевода с карты на карту 6,600.00 AMD 5175***1234, TRN NU 700000002 AMERIABANK API GATE, AM 18.12.26 14:39, Баланс: 12,345.67 AMD

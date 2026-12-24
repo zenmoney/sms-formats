@@ -1,0 +1,7 @@
+Возврат покупки на (.+?)\s+(\d[\d\s.,]*)\s+([^\s.]+)\.\s+Доступно\s+(\d[\d\s.,]*)\s+([^\s]+)
+
+-----COLUMNS-----
+payee;income;instrument;av_balance;acc_instrument
+
+-----EXAMPLE-----
+Возврат покупки на WB 160 ₽. Доступно 160 ₽ ║ WB Кошелёк
