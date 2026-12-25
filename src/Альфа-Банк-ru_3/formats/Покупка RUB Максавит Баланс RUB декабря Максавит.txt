@@ -1,0 +1,7 @@
+\*\*(\d+)\s+Покупка\s+(\d[\d\s.,]*)\s+([A-Z]{3}),\s+(.+?)\s+Баланс\s+(\d[\d\s.,]*?)\s+([A-Z]{3})\s+(\d{1,2}\s+[А-Яа-я]+)
+
+-----COLUMNS-----
+syncid;outcome;instrument;payee;balance;acc_instrument;date#dM
+
+-----EXAMPLE-----
+**2848 Покупка 425 RUB, Максавит Баланс 27 575 RUB 25 декабря 12:31 ║ -425 ₽. Максавит
