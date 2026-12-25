@@ -1,0 +1,7 @@
+Пополнение на\s+(\d[\d\s.,]*?)\s+([^\w\s,]+),\s+счет\s+([A-Z]{3})\.\s+Доступно\s+(\d[\d\s.,]*?)\s+([^\w\s,]+).*
+
+-----COLUMNS-----
+income;instrument;acc_instrument;av_balance;acc_instrument
+
+-----EXAMPLE-----
+Пополнение на 130 159,5 ₽, счет RUB. Доступно 152 756,1 ₽ ║ Т-Банк
