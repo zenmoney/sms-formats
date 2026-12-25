@@ -1,0 +1,7 @@
+Sum:\s*(\d[\d\s.,]*)\s*([A-Z]{3})\s+.*?\s+Dostupna suma=(\d[\d\s.,]*)\s*([A-Z]{3})
+
+-----COLUMNS-----
+income;instrument;av_balance;acc_instrument
+
+-----EXAMPLE-----
+Sum:11 152.25 UAH  Zarakhuvannia pensiinykh vyplat  Dostupna suma=13 792.02 UAH  oschadbank.ua/chat
