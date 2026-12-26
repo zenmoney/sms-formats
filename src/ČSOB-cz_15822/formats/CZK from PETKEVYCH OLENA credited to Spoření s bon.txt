@@ -1,0 +1,7 @@
+([A-Z]{3})\s+(\d[\d,]*\.\d{2}) from (.*?) \d{9}/\d{4} credited
+
+-----COLUMNS-----
+instrument;income;payee
+
+-----EXAMPLE-----
+CZK 7,144.50 from PETKEVYCH OLENA 360428238/0300 credited to Spoření s bonusem 360428246/0300. ║ 💸 Incoming payment
