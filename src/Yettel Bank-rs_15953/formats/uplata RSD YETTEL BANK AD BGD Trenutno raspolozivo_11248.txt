@@ -11,4 +11,6 @@ syncid#cash;income;instrument;date#dMy;payee;av_balance;acc_instrument
 
 -----EXAMPLE-----
 5574****1234, uplata: 1,000.00 EUR, 18.12.2026, YETTEL.BANK AD        BEOGRAD . Trenutno raspolozivo: 1,000.00 EUR. ║ Transakcija je odobrena
+
+-----EXAMPLE-----
 5574****0678, uplata: 1,445.00 EUR, 18.12.2026, YETTEL.BANK AD        BEOGRAD . Trenutno raspolozivo: 1,445.00 EUR. ║ Transakcija je odobrena
