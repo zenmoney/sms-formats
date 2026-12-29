@@ -1,0 +1,7 @@
+Transaction time:\s+\d{2}:\d{2}\s+(\d{2}/\d{2}/\d{4}).*?Accounts:\s+\d*(\d{4}).*?Transaction amount:\s+\+(\d[\d\s.,]*)\s+([A-Z]{3}).*?Ending balance:\s+(\d[\d\s.,]*)\s+([A-Z]{3}).*?Transaction note:\s+(.+?)\s+Transaction code:
+
+-----COLUMNS-----
+date#dMy;syncid;income;instrument;balance;acc_instrument;comment
+
+-----EXAMPLE-----
+Transaction time: 17:04 22/12/2026 Accounts: 8900042022 Transaction amount: +440,000 VND Ending balance: 6,084,050 VND Transaction note: Nop tien Transaction code: 8881Gv8G-8EXdHsoUB ║
