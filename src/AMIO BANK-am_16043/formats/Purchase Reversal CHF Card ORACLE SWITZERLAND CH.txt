@@ -1,0 +1,16 @@
+(?:Purchase Reversal|Գնման չեղարկում|Отмена покупки)\s+(\d[\d\s.,]*[.,]\d{2})\s+([A-Z]{3})\s+(?:Card|Քարտ|Карта)\W+(\d{4})\s+(.+?),\s*[A-Z]{2}\b
+
+-----COLUMNS-----
+income;instrument;syncid;payee
+
+-----EXAMPLE-----
+Purchase Reversal 0.81 CHF
+Card • 1234 ORACLE SWITZERLAND, CH
+
+-----EXAMPLE-----
+Отмена покупки 0.81 CHF
+Карта • 1234 ORACLE SWITZERLAND, CH
+
+-----EXAMPLE-----
+Գնման չեղարկում 0.81 CHF
+Քարտ • 1234 ORACLE SWITZERLAND, CH
