@@ -1,4 +1,4 @@
-Sum:\s*(\d[\d\s.,]*)\s*([A-Z]{3})\s+.*?\s+Dostupna suma=(\d[\d\s.,]*)\s*([A-Z]{3})
+^Sum:\s*(\d[\d\s.,]*)\s*([A-Z]{3})\s+.*?\s+Dostupna suma=(\d[\d\s.,]*)\s*([A-Z]{3})
 
 -----COLUMNS-----
 income;instrument;av_balance;acc_instrument
