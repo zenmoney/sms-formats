@@ -1,0 +1,13 @@
+(?:Purchase Reversal|Գնման չեղարկում|Отмена покупки)\s+(\d[\d\s.,]*[.,]\d{2})\s+([A-Z]{3})\s+\d+\*+(\d{4})\s*,\s*TRN NU\s+\d+\s+(.+?),\s*[A-Z]{2}\s+(\d{2}\.\d{2}\.\d{2})\s+\d{2}:\d{2}\s+(?:Balance|Մնացորդ|Баланс):\s*(-?\d[\d\s.,]*[.,]\d{2})\s+([A-Z]{3})
+
+-----COLUMNS-----
+income;instrument;syncid;payee;date#dMy;balance;acc_instrument
+
+-----EXAMPLE-----
+Purchase Reversal 0.81 CHF 4722***1234 ,TRN NU 700000005 ORACLE SWITZERLAND, CH 23.12.26 17:12 Balance: 46.40 USD
+
+-----EXAMPLE-----
+Отмена покупки 0.81 CHF 4722***1234 ,TRN NU 700000005 ORACLE SWITZERLAND, CH 23.12.26 17:12 Баланс: 46.40 USD
+
+-----EXAMPLE-----
+Գնման չեղարկում 0.81 CHF 4722***1234 ,TRN NU 700000005 ORACLE SWITZERLAND, CH 23.12.26 17:12 Մնացորդ: 46.40 USD
