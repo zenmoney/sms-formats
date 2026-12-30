@@ -1,0 +1,7 @@
+Перевод с карты\s*(\d[\d\s.,]*)([^\d\s,]+),\s*(.+?)\.\s*Остаток:\s*(\d[\d\s]*[.,]\d{2})([^\d\s,]+),\s*\*(\d{4})
+
+-----COLUMNS-----
+outcome;instrument;payee;balance;acc_instrument;syncid
+
+-----EXAMPLE-----
+Перевод с карты 8800₽, MultiTransfer. Остаток: 54371.79₽, *9664 ║ МТС Деньги
