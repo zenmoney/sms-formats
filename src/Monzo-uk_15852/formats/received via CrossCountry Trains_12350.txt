@@ -1,0 +1,7 @@
+([^\w\s\d])(\d[\d\s.,]*)\s+received via\s+(.+?)(?=\s*║)
+
+-----COLUMNS-----
+instrument;income;payee
+
+-----EXAMPLE-----
+🚆 £12.90 received via CrossCountry Trains ║
