@@ -1,0 +1,7 @@
+Покупка з видачею готівки по \d{6}\*{6}(\d{4}) на суму:\s*(\d[\d\s.,]*)\s+([A-Z]{3})\s+(.+?),\s*(\d{2}\.\d{2}\.\d{4}).*?Доступно:\s*(-?\d[\d\s.,]*[.,]\d{2})(?=\s)(?:\s+)([A-Z]{3})
+
+-----COLUMNS-----
+syncid#cash;outcome;instrument;payee;date#dMy;av_balance;acc_instrument
+
+-----EXAMPLE-----
+Покупка з видачею готівки по 412717******5005 на суму: 1059.00 UAH  POS S1300D7V AZS525Fursi>FURSY UA, 27.12.2026 13:48:28 (at Kyiv time) Доступно: 42632.43 UAH ║ amobank
