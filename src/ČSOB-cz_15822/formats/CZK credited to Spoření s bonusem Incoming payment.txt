@@ -1,0 +1,7 @@
+([A-Z]{3})\s+(\d[\d\s.,]*?)\s+credited to.*?Incoming payment
+
+-----COLUMNS-----
+instrument;income
+
+-----EXAMPLE-----
+CZK 3.20 credited to Spoření s bonusem 360428246/0300. ║ 💸 Incoming payment
