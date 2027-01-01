@@ -1,0 +1,7 @@
+MUTQ HASHVIN\s+(\d[\d\s.,]*)\s+([A-Z]{3})\s+\d+\*{3}(\d{4}),\s+SBQ,\s+AM\s+(\d{2}\.\d{2}\.\d{4})\s+\d{2}:\d{2}\s+MNACORD:\s+(\d[\d\s.,]*[.,]\d{2})(?=\s|$)\s+([A-Z]{3})
+
+-----COLUMNS-----
+income;instrument;syncid;date#dMy;balance;acc_instrument
+
+-----EXAMPLE-----
+MUTQ HASHVIN 9,800.00 AMD 4318***9020, SBQ, AM 21.12.2026 08:00 MNACORD: 57,242.44 AMD

@@ -1,0 +1,7 @@
+Tranzacția în sumă de\s+(\d[\d\s.,]*)\s+([A-Z]{3}).*?Sold disponibil:\s*(\d[\d\s.,]*)\s+([A-Z]{3})
+
+-----COLUMNS-----
+income;instrument;av_balance;acc_instrument
+
+-----EXAMPLE-----
+Tranzacția în sumă de 22 MDL a fost anulată. Sold disponibil: 2649.2 MDL. ║

@@ -1,0 +1,7 @@
+You received a ([A-Z]{3})(\d[\d\s.,]*) refund from ([^║]+?)\s+║
+
+-----COLUMNS-----
+instrument;income;payee
+
+-----EXAMPLE-----
+You received a PLN1 refund from Orange Flex ║ Refund received ✅
