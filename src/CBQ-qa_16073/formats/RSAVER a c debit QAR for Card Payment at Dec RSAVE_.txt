@@ -1,0 +1,12 @@
+^(?:RSAVER\d+)\s+a/c\s+debit\s+(?:[A-Z]{3})\s+(?:[\d,]+\.\d{2})\s+for\s+Card\s+Payment\s+at\s+\d{2}:\d{2},\s+(?:\d{2}-[A-Za-z]{3}-\d{2})\s+RSAVER\d+\s+Balance:\s+[A-Z]{3}\s+(?:-?[\d,]+\.\d{2})\s+Card\s+Available\s+Balance:\s+[A-Z]{3}\s+(?:-?[\d,]+\.\d{2})$
+
+-----COLUMNS-----
+
+
+-----EXAMPLE-----
+RSAVER1 a/c debit
+QAR 1,000.00
+for Card Payment
+at 18:00, 06-Dec-26
+RSAVER1 Balance: QAR 25.00
+Card Available Balance: QAR 9,777.93
