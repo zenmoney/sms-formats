@@ -1,0 +1,11 @@
+^Current\s+Acc\s+[xX]{3}\d{2}(?:\d{4})\s+debited\s+with\s+QAR\s+(?:(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})\s+for\s+Standing\s+Order\s+at\s+(?:(?:[01]\d|2[0-3]):[0-5]\d),\s+(?:\d{2}-[A-Za-z]{3}-\d{2})\s+Current\s+Acc\s+Bal:\s+QAR\s+(?:-?(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2}),\s+Regular\s+Saver\s+Acc\s+Bal:\s+QAR\s+(?:-?(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})$
+
+-----COLUMNS-----
+
+
+-----EXAMPLE-----
+Current Acc xxx001234 debited with QAR 100.00
+for Standing Order
+ at 03:00, 08-Feb-26
+Current Acc Bal: QAR 1,419.50,
+Regular Saver Acc Bal: QAR 200.00
