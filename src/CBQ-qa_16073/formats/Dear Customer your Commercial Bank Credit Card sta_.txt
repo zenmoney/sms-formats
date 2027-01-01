@@ -1,0 +1,8 @@
+^Dear\s+Customer,\s+your\s+Commercial\s+Bank\s+Credit\s+Card\s+statement\s+for\s+card\s+ending\s+with\s+(?:\d{4})\s+has\s+been\s+generated\.\s+A\s+minimum\s+payment\s+of\s+QAR\s+(?:(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})\s+is\s+due\s+on\s+(?:\d{2}/\d{2}/\d{4})\.\s+Kindly\s+ignore\s+this\s+message\s+if\s+you\s+have\s+already\s+made\s+the\s+payment\.$
+
+-----COLUMNS-----
+
+
+-----EXAMPLE-----
+Dear Customer,
+your Commercial Bank Credit Card statement for card ending with 1234 has been generated. A minimum payment of QAR 120.00 is due on 15/02/2026. Kindly ignore this message if you have already made the payment.
