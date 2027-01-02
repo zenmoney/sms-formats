@@ -1,7 +1,7 @@
-^Regular\s+Saver\s+Acc\s+[xX]{3}\d{2}(\d{4})\s+debited\s+with\s+QAR\s+(?:(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})\s+for\s+Transfer\s+ref\s+(?:[^,\r\n]+?)\s+at\s+(?:(?:[01]\d|2[0-3]):[0-5]\d),\s+(?:\d{2}-[A-Za-z]{3}-\d{2})\s+Regular\s+Saver\s+Acc\s+Bal:\s+(QAR)\s+(-?(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2}),\s+Current\s+Acc\s+Bal:\s+QAR\s+(?:-?(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})$
+Regular\s+Saver\s+Acc\s+[xX]{3}\d{2}(\d{4})\s+debited\s+with\s+([A-Z]{3})\s+((?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})\s+for\s+Transfer\s+ref\s+(.+?)\s+at\s+(?:[01]\d|2[0-3]):[0-5]\d,\s+(\d{2}-[A-Za-z]{3}-\d{2})\s+Regular\s+Saver\s+Acc\s+Bal:\s+([A-Z]{3})\s+(-?(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2}),\s+(Current\s+Acc)\s+Bal:\s+[A-Z]{3}\s+-?(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2}$
 
 -----COLUMNS-----
-syncid;acc_instrument;balance
+syncid#checking;instrument;outcome;comment;date#dMy;acc_instrument;balance;payee
 
 -----EXAMPLE-----
 Regular Saver Acc xxx005678 debited with QAR 35.00
