@@ -1,0 +1,21 @@
+Reversal\s+of\s+transaction\s+on\s+your\s+card\s+ending\s+\*{2}(\d{4})\s+at\s+(.+?)\s+for\s+([A-Z]{3})\s+((?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})\s+at\s+(?:[01]\d|2[0-3]):[0-5]\d,\s+(\d{2}-[A-Za-z]{3}-\d{2})\s+Available\s+[Ll]imit:\s*(?:([A-Z]{3})\s+)?(-?(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})$
+
+-----COLUMNS-----
+syncid;payee;instrument;income;date#dMy;acc_instrument;av_balance
+
+-----EXAMPLE-----
+Reversal of transaction on your card ending **1234
+at TEST CAFE
+for QAR 12.50
+at 11:28, 02-Dec-26
+Available Limit: 8,777.93
+
+-----EXAMPLE-----
+Reversal of transaction on your card ending **1234
+at EXAMPLE RIDE
+for KES 300.00
+at 17:30, 05-Dec-26
+Available Limit: 8,777.93
+
+-----EXAMPLE-----
+Reversal of transaction on your card ending **1234 at SAMPLE STORE for USD 40.00 at 15:30, 04-Dec-26 Available Limit: QAR 2,500.75

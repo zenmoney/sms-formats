@@ -1,0 +1,9 @@
+^New\s+Credit\s+Limit\s+on\s+your\s+credit\s+card\s+ending\s+with\s+\*{2}(\d{4})\s+is\s+(?:[A-Z]{3})\s+(?:[\d,]+\.\d{2})\s+Available\s+[Ll]imit:\s+([A-Z]{3})\s+(-?[\d,]+\.\d{2})$
+
+-----COLUMNS-----
+syncid;acc_instrument;av_balance
+
+-----EXAMPLE-----
+New Credit Limit on your credit card ending with **1234 is
+QAR 12,000.00
+Available limit: QAR 9,777.93

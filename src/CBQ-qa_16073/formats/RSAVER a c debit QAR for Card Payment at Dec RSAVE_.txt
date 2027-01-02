@@ -1,0 +1,12 @@
+(RSAVER\d+)\s+a/c\s+debit\s+([A-Z]{3})\s+((?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})\s+for\s+(Card\s+Payment)\s+at\s+(?:[01]\d|2[0-3]):[0-5]\d,\s+(\d{2}-[A-Za-z]{3}-\d{2})\s+\1\s+Balance:\s+([A-Z]{3})\s+(-?(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})\s+Card\s+Available\s+Balance:\s+[A-Z]{3}\s+-?(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2}$
+
+-----COLUMNS-----
+syncid#ccard;instrument;outcome;payee;date#dMy;acc_instrument;balance
+
+-----EXAMPLE-----
+RSAVER1 a/c debit
+QAR 1,000.00
+for Card Payment
+at 18:00, 06-Dec-26
+RSAVER1 Balance: QAR 25.00
+Card Available Balance: QAR 9,777.93
