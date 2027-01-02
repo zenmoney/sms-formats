@@ -1,7 +1,7 @@
-^(?:Покупка|Перевод):(?!.*етали).*?([\d\s.,]*\d)\s*([а-яa-zA-Z]{1,3}|\W)\s+(.*?)\s*.осту.*?(-?[\d\s.,]*\d)\s*([а-яa-zA-Z]{1,3}|\W).*
+(?:Банк продавца\s+обработ[а-я]+\s+вашу\s+(?:покупку|перевод)\s+)?(?:Покупка|Перевод):\s*(\d[\d\s.,]*)\s*(\S+)(?:\s+\((\d[\d\s.,]*[.,]?\d*)\s+([^\s)]+)\))?(?:\s+(.*?))?(?=\s*Доступно:)\s*Доступно:\s*([\d\s.,]*[.,]?\d*)\s*(\S+)
 
 -----COLUMNS-----
-outcome;instrument;payee;av_balance;acc_instrument
+outcome;instrument;op_outcome;op_instrument;payee;av_balance;acc_instrument
 
 -----EXAMPLE-----
 Покупка: 9621т A-STORE HYPERMARKET KA Доступно: 9710,87т
@@ -14,3 +14,23 @@ outcome;instrument;payee;av_balance;acc_instrument
 
 -----EXAMPLE-----
 Покупка: 1803т Доступно: 56 033,41т
+
+-----EXAMPLE-----
+Банк продавца обработал вашу покупку Покупка: 505 ₸ Супермаркет Adal Доступно: 85,19 ₸ ║
+
+-----EXAMPLE-----
+Банк продавца обрабатывает вашу покупку Покупка: 200 ₸ ONESHOT Доступно: 61 543,45 ₸ ║ Kaspi Gold
+
+-----EXAMPLE-----
+Покупка: 3500т
+Доступно: 6318.18т
+Детали: TOO 2Day Telecom на www.kaspi.kz
+
+-----EXAMPLE-----
+Перевод: 21 107т Доступно: 259 361,75т Детали: Оплата кредита Kaspi Bank
+
+-----EXAMPLE-----
+Покупка: 8,52 HK$ (516,88 ₸) PinDuoDuo.com Доступно: 26 723,11 ₸ ║
+
+-----EXAMPLE-----
+Покупка: 12,96 HK$ (764,92 ₸) PinDuoDuo Доступно: 71 594,29 ₸ ║ Kaspi Gold
