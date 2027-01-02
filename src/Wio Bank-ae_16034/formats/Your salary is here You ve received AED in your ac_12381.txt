@@ -1,0 +1,7 @@
+You've received\s+([A-Z]{3})\s+(\d[\d\s]*[.,]\d{2})\s+in your account
+
+-----COLUMNS-----
+instrument;income
+
+-----EXAMPLE-----
+Your salary is here! You've received AED 2100.00 in your account. Let your money work for you! Earn interest by depositing into your Savings Space
