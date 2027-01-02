@@ -1,0 +1,7 @@
+(\d[\d\s]*[.,]\d{2})\s+([A-Z]{3})\s+\((\d[\d\s]*[.,]\d{2})\s+([A-Z]{3})\),\s+купівля\s+(.+?),\s+(\d{2}\.\d{2}\.\d{4})\s+\d{2}:\d{2}:\d{2},\s+кешбек\s+(\d[\d\s]*[.,]\d{2})\s+([A-Z]{3}),\s+\*(\d{4}),\s+доступно\s+(\d[\d\s]*[.,]\d{2})\s+([A-Z]{3}),\s+власні кошти\s+(\d[\d\s]*[.,]\d{2})\s+([A-Z]{3})\s+║\s+списання
+
+-----COLUMNS-----
+op_outcome;op_instrument;outcome;instrument;payee;date#dMy;cashback;instrument;syncid;av_balance;acc_instrument;balance;acc_instrument
+
+-----EXAMPLE-----
+1.00 USD (46.18 UAH), купівля GROK XAI, 02.01.2027 15:53:28, кешбек 0.23 UAH, *7681, доступно 8.44 UAH, власні кошти 8.44 UAH ║ списання
